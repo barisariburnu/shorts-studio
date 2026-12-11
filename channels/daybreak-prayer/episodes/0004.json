@@ -1,0 +1,49 @@
+{
+  "title": "When Yesterday Went Wrong",
+  "description": "A prayer for a fresh start after missing an important promise, inspired by Lamentations 3:22-23.",
+  "verse": "Lamentations 3:22-23",
+  "series": "New Beginnings",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "You promised you'd be there."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "This morning, the unused ticket is still in your pocket."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Lamentations three, verses twenty-two and twenty-three, speaks of God's fresh mercy each morning."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "God, thank you for meeting me here."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "I let someone down yesterday, and I still feel awful."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me call and hear what I missed."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Show me how to make a promise I can keep this time."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Let your mercy shape my next step. Amen."
+    }
+  ]
+}

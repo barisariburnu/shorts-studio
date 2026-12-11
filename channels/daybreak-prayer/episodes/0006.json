@@ -1,0 +1,49 @@
+{
+  "title": "When the Fridge Is Almost Empty",
+  "description": "A prayer for today's meals and the courage to ask for help, inspired by Matthew 6:11.",
+  "verse": "Matthew 6:11",
+  "series": "Daily Needs",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "There's half a carton of milk and one egg left."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "You're wondering what to make for dinner."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "In Matthew six, verse eleven, Jesus teaches us to ask for today's bread."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Father, please give us enough to eat today."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "You know how hard it is for me to ask."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me the courage to call the neighborhood pantry this morning."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Bless the hands that stock those shelves."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Please remember every hungry family this morning. Amen."
+    }
+  ]
+}

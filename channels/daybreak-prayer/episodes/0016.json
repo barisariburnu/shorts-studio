@@ -1,0 +1,54 @@
+{
+  "title": "A Prayer for the Hospital Waiting Room",
+  "description": "A quiet prayer while you wait for news at the hospital, inspired by Psalm 23:4.",
+  "verse": "Psalm 23:4",
+  "series": "Quiet Courage",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Each time those doors open, you look up."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "You're still waiting for news."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Psalm twenty-three, verse four, describes God's presence in the darkest valley."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Shepherd, sit beside me in this waiting room."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "You know how scared I am."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Be near the person I love behind those doors."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Guide the hands of everyone caring for them."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me ask a friend to come and wait with me."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Stay close through this next hour. Amen."
+    }
+  ]
+}

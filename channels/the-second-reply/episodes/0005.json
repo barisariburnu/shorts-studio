@@ -1,0 +1,59 @@
+{
+  "title": "The Client Moves the Launch Up a Week",
+  "title_tr": "Bir hafta öne çekilen açılış",
+  "description": "When the launch date moves, decide what has to be live on day one.",
+  "series": "Client",
+  "visual": "calendar",
+  "lines": [
+    {
+      "who": "N",
+      "text": "Launch day just moved up a week. What changes?",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "We need the entire site live next Monday.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "That gives us three days for testing. Can we keep the original date?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "We already announced the date.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Find out what visitors actually need on day one.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "We can launch the main page on Monday.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Which of the other pages can wait until next week?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "The blog can wait. We need the signup form.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll test that first and send a preview tomorrow.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "A fixed date still leaves room to negotiate scope.",
+      "kind": "close"
+    }
+  ]
+}

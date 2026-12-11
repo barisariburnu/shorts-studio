@@ -1,0 +1,20 @@
+{
+  "name": "Matchday Arcade",
+  "format": "matchday",
+  "timezone": "Europe/Istanbul",
+  "visibility": "public",
+  "duration": 52,
+  "made_with_ai": false,
+  "routes": {
+    "youtube": "postiz",
+    "facebook": "postiz",
+    "instagram": "postiz"
+  },
+  "windows": [
+    {
+      "start": "09:30",
+      "publish": "11:00"
+    }
+  ],
+  "minimum_gap_minutes": 15
+}

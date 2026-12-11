@@ -1,0 +1,59 @@
+{
+  "title": "Your Manager Wants a Weekend Update",
+  "title_tr": "Pazar günü istenen güncelleme",
+  "description": "Share the numbers your manager needs without committing your weekend.",
+  "series": "Manager",
+  "visual": "phone",
+  "lines": [
+    {
+      "who": "N",
+      "text": "It's Friday. Your boss wants a Sunday update.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Can you send me the latest numbers on Sunday morning?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll be offline this weekend.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "It'll only take a minute.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "The question is who needs access, and when.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "I'll send the latest numbers before I leave today.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "If you need live figures on Sunday, here's the dashboard.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Does it include the new stores?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Yes. Select all locations in the top right corner.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "You offered access to the numbers without promising your weekend.",
+      "kind": "close"
+    }
+  ]
+}

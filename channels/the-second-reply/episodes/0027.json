@@ -1,0 +1,64 @@
+{
+  "title": "A Coworker Asks What You Earn",
+  "title_tr": "İş arkadaşın maaşını sorarsa",
+  "description": "A colleague shares their salary and asks for yours. Offer a useful source for pay information while keeping your figure private.",
+  "series": "Coworker",
+  "visual": "generic",
+  "lines": [
+    {
+      "who": "N",
+      "text": "Your coworker just shared their salary. Do you share yours?",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "So, what are they paying you?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Oh, I wasn't expecting that question.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "I told you my salary.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Acknowledge what they shared. You still get to choose.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Thanks for being open with me.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'd rather keep my number private.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "But I can share the pay range for the role.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "That would help. Where did you find it?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "It's on the new job posting. I'll send it over.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Share what you're comfortable sharing.",
+      "kind": "close"
+    }
+  ]
+}

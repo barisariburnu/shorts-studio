@@ -1,0 +1,23 @@
+{
+  "name": "Daybreak Prayer",
+  "brief": "An English morning prayer for a specific everyday struggle. Speak with quiet warmth to one listener. Use a Bible reference and a faithful paraphrase, then an original Christian prayer with one modest human action. No guarantees or transactional faith.",
+  "series": [
+    "Daily Needs",
+    "Family",
+    "Quiet Courage",
+    "New Beginnings",
+    "Gratitude"
+  ],
+  "timezone": "America/New_York",
+  "time": "07:00",
+  "queue_depth": 4,
+  "visibility": "public",
+  "made_with_ai": true,
+  "voices": {
+    "N": "SAz9YHcvj6GT2YYXdXww"
+  },
+  "model": "eleven_v4",
+  "speed": 0.93,
+  "facebook_time": "07:00",
+  "format": "prayer"
+}

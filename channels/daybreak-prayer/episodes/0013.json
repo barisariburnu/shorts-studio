@@ -1,0 +1,49 @@
+{
+  "title": "A Quiet Birthday Prayer",
+  "description": "A birthday prayer for a day that might feel different this year, inspired by Psalm 118:24.",
+  "verse": "Psalm 118:24",
+  "series": "Gratitude",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Is it your birthday today?"
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Maybe you expected this year to look different."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Psalm one hundred eighteen, verse twenty-four, invites us to welcome this day with joy."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "God, thank you for another morning and another year of life."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "I have so many plans that never quite came together."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me celebrate the life I have today."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "I'll call the friend who always makes me laugh."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Thank you for the gift of being here. Amen."
+    }
+  ]
+}

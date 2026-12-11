@@ -1,0 +1,54 @@
+{
+  "title": "When Your Brother Asks for Forgiveness",
+  "description": "A prayer for honesty and patience after an apology from your brother. Inspired by Colossians 3:13.",
+  "verse": "Colossians 3:13",
+  "series": "Family",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Your brother finally called to apologize."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "What if you still feel hurt?"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Colossians three, verse thirteen, calls us to be patient"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "and forgive as the Lord forgave us."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Jesus, you know what happened between us at the dinner table."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me hear his apology without hiding my pain."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Show me how to begin forgiving him."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me words to explain why I still need time."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Be with us in this conversation. Amen."
+    }
+  ]
+}

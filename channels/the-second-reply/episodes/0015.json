@@ -1,0 +1,64 @@
+{
+  "title": "Someone Adds You to Every Meeting",
+  "title_tr": "Her toplantıya seni de çağırıyorlar",
+  "description": "A teammate needs your expertise for one part of a long planning meeting. Set a time for questions and agree on when you can leave.",
+  "series": "Coworker",
+  "visual": "calendar",
+  "lines": [
+    {
+      "who": "N",
+      "text": "An hour on your calendar. One question for you.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Can you join the whole rollout meeting tomorrow?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I sent the installation steps yesterday.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "We need you there just in case.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Give questions their own slot on the agenda.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Can I join for the first ten minutes to answer questions",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "and then leave you to plan the rollout?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Can we cover the backup plan first?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Sure. I'll walk you through it.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Great. I'll move that to the top.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Make it clear when you're needed and when you're free to leave.",
+      "kind": "close"
+    }
+  ]
+}

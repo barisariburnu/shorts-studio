@@ -1,0 +1,64 @@
+{
+  "title": "The Client Wants One More Free Revision",
+  "title_tr": "Bir küçük revizyon daha",
+  "description": "A tiny revision can involve six separate files. Make the hidden work visible.",
+  "series": "Client",
+  "visual": "email",
+  "lines": [
+    {
+      "who": "N",
+      "text": "One tiny edit. Six different files. How do you reply?",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Could you swap this photo for free? We already picked a new one.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "We've used the two revisions included in the price.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "It's only a tiny change.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Don't argue about the word tiny.",
+      "kind": "pause"
+    },
+    {
+      "who": "N",
+      "text": "Show them the work they can't see.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Changing the image is quick. Updating all six sizes takes an hour.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Shall I send you a quote first?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Actually, we only need the square version today.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Great. I'll price that one separately.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Name the extra work before you agree to do it.",
+      "kind": "close"
+    }
+  ]
+}

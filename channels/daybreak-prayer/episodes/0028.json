@@ -1,0 +1,54 @@
+{
+  "title": "A Prayer Before an Uncomfortable Meeting",
+  "description": "A prayer for fairness and humility before a difficult conversation at work. Inspired by Micah 6:8.",
+  "verse": "Micah 6:8",
+  "series": "New Beginnings",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "The meeting starts in five minutes."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Have you already decided who's at fault?"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Micah six, verse eight, calls us to fairness, mercy,"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "and a humble life with God."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Father, I have my notes in front of me."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "There may be a part of the story I've missed."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me ask a question before I draw a conclusion."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "If I was wrong, give me the courage to say so."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Guide my words today. Amen."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "A Prayer Before You Open the Test Results",
+  "description": "A prayer for the moment between getting a notification and reading your results. Inspired by Psalm 56:3.",
+  "verse": "Psalm 56:3",
+  "series": "Quiet Courage",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "The notification says your test results are ready."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Your hand is shaking."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "In Psalm fifty-six, verse three, the writer turns to God in fear."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Lord, you know what I'm afraid to read."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "I'm going to ask someone I trust to sit beside me."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me take in the news slowly, one sentence at a time."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me courage to ask about anything I don't understand."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Whatever the words say, be near me. Amen."
+    }
+  ]
+}

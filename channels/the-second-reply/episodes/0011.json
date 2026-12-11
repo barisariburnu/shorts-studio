@@ -1,0 +1,69 @@
+{
+  "title": "A Client Wants the Files Before the Agreed Payment",
+  "title_tr": "Ödemeden önce dosyaları isteyen müşteri",
+  "description": "A client wants the final artwork early. Give their team a way to check it while the payment is pending.",
+  "series": "Client",
+  "visual": "email",
+  "lines": [
+    {
+      "who": "N",
+      "text": "Your client wants the files. The invoice is still unpaid.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Can you send the artwork now? Our designer's waiting.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "We agreed on payment before delivery.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Don't you trust us?",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "That question can feel personal.",
+      "kind": "pause"
+    },
+    {
+      "who": "N",
+      "text": "Bring it back to the handover.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "I follow the same process for every project.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "You can review the preview today,",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "and I'll send the files when the payment clears.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "We just need to check the spelling of a sponsor's name.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll send a close-up of that section now.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Find out what they need to check today.",
+      "kind": "close"
+    }
+  ]
+}

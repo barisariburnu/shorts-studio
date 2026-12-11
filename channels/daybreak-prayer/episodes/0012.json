@@ -1,0 +1,49 @@
+{
+  "title": "A Prayer for the Exhausted Caregiver",
+  "description": "An invitation to rest when someone you love needs constant care. Inspired by Matthew 11:28.",
+  "verse": "Matthew 11:28",
+  "series": "Quiet Courage",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "You were up three times last night."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Now someone needs you again."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "In Matthew eleven, verse twenty-eight, Jesus invites weary people to rest with him."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Jesus, you know how much I love them."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "You also know how tired I am."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "When my neighbor offers to sit with them, help me say yes."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me a little time to breathe in the sunshine on the porch."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "I bring my tired heart to you. Amen."
+    }
+  ]
+}

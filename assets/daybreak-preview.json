@@ -1,0 +1,406 @@
+[
+  {
+    "who": "N",
+    "kind": "hook",
+    "text": "If you're counting bills before you even get out of bed,",
+    "st": 0.23,
+    "en": 4.3054,
+    "p": [],
+    "w": [
+      [
+        "If",
+        0.23
+      ],
+      [
+        "you're",
+        0.4329
+      ],
+      [
+        "counting",
+        0.6407
+      ],
+      [
+        "bills",
+        1.3048
+      ],
+      [
+        "before",
+        1.7849
+      ],
+      [
+        "you",
+        2.3715
+      ],
+      [
+        "even",
+        2.6598
+      ],
+      [
+        "get",
+        3.1436
+      ],
+      [
+        "out",
+        3.4722
+      ],
+      [
+        "of",
+        3.7613
+      ],
+      [
+        "bed,",
+        3.924
+      ]
+    ]
+  },
+  {
+    "who": "N",
+    "kind": "hook",
+    "text": "let's pray together.",
+    "st": 4.7304,
+    "en": 6.2658,
+    "p": [],
+    "w": [
+      [
+        "let's",
+        4.7304
+      ],
+      [
+        "pray",
+        5.2201
+      ],
+      [
+        "together.",
+        5.6122
+      ]
+    ]
+  },
+  {
+    "who": "N",
+    "kind": "verse",
+    "text": "Philippians four, verse six, invites us to bring our worries to God.",
+    "st": 7.1028,
+    "en": 13.3213,
+    "p": [],
+    "w": [
+      [
+        "Philippians",
+        7.1028
+      ],
+      [
+        "four,",
+        7.9968
+      ],
+      [
+        "verse",
+        8.7369
+      ],
+      [
+        "six,",
+        9.098
+      ],
+      [
+        "invites",
+        9.8503
+      ],
+      [
+        "us",
+        10.5445
+      ],
+      [
+        "to",
+        10.8597
+      ],
+      [
+        "bring",
+        10.9828
+      ],
+      [
+        "our",
+        11.4845
+      ],
+      [
+        "worries",
+        12.0433
+      ],
+      [
+        "to",
+        12.7054
+      ],
+      [
+        "God.",
+        12.8651
+      ]
+    ]
+  },
+  {
+    "who": "N",
+    "kind": "prayer",
+    "text": "Father, you know what's due and what I have left.",
+    "st": 14.3043,
+    "en": 17.8516,
+    "p": [],
+    "w": [
+      [
+        "Father,",
+        14.3043
+      ],
+      [
+        "you",
+        15.1005
+      ],
+      [
+        "know",
+        15.3536
+      ],
+      [
+        "what's",
+        15.5733
+      ],
+      [
+        "due",
+        16.0745
+      ],
+      [
+        "and",
+        16.294
+      ],
+      [
+        "what",
+        16.5126
+      ],
+      [
+        "I",
+        16.7553
+      ],
+      [
+        "have",
+        17.0022
+      ],
+      [
+        "left.",
+        17.3466
+      ]
+    ]
+  },
+  {
+    "who": "N",
+    "kind": "prayer",
+    "text": "Thank you for carrying me through yesterday.",
+    "st": 18.5846,
+    "en": 21.6899,
+    "p": [],
+    "w": [
+      [
+        "Thank",
+        18.5846
+      ],
+      [
+        "you",
+        19.0661
+      ],
+      [
+        "for",
+        19.2473
+      ],
+      [
+        "carrying",
+        19.5197
+      ],
+      [
+        "me",
+        20.1273
+      ],
+      [
+        "through",
+        20.3236
+      ],
+      [
+        "yesterday.",
+        20.7497
+      ]
+    ]
+  },
+  {
+    "who": "N",
+    "kind": "prayer",
+    "text": "Give me courage to open the envelope,",
+    "st": 22.4879,
+    "en": 25.1587,
+    "p": [],
+    "w": [
+      [
+        "Give",
+        22.4879
+      ],
+      [
+        "me",
+        22.7829
+      ],
+      [
+        "courage",
+        22.9984
+      ],
+      [
+        "to",
+        23.508
+      ],
+      [
+        "open",
+        23.7829
+      ],
+      [
+        "the",
+        24.3092
+      ],
+      [
+        "envelope,",
+        24.4629
+      ]
+    ]
+  },
+  {
+    "who": "N",
+    "kind": "prayer",
+    "text": "wisdom to make the call,",
+    "st": 25.6287,
+    "en": 27.3097,
+    "p": [],
+    "w": [
+      [
+        "wisdom",
+        25.6287
+      ],
+      [
+        "to",
+        26.1639
+      ],
+      [
+        "make",
+        26.3044
+      ],
+      [
+        "the",
+        26.6665
+      ],
+      [
+        "call,",
+        26.7864
+      ]
+    ]
+  },
+  {
+    "who": "N",
+    "kind": "prayer",
+    "text": "and the humility to ask for help.",
+    "st": 27.7997,
+    "en": 30.5662,
+    "p": [],
+    "w": [
+      [
+        "and",
+        27.7997
+      ],
+      [
+        "the",
+        28.1619
+      ],
+      [
+        "humility",
+        28.3195
+      ],
+      [
+        "to",
+        29.1478
+      ],
+      [
+        "ask",
+        29.4144
+      ],
+      [
+        "for",
+        29.7628
+      ],
+      [
+        "help.",
+        30.0515
+      ]
+    ]
+  },
+  {
+    "who": "N",
+    "kind": "prayer",
+    "text": "Stay with me as I take one small step today.",
+    "st": 31.5012,
+    "en": 35.1319,
+    "p": [],
+    "w": [
+      [
+        "Stay",
+        31.5012
+      ],
+      [
+        "with",
+        31.9226
+      ],
+      [
+        "me",
+        32.1498
+      ],
+      [
+        "as",
+        32.4881
+      ],
+      [
+        "I",
+        32.7808
+      ],
+      [
+        "take",
+        32.9599
+      ],
+      [
+        "one",
+        33.3248
+      ],
+      [
+        "small",
+        33.5657
+      ],
+      [
+        "step",
+        34.1673
+      ],
+      [
+        "today.",
+        34.5365
+      ]
+    ]
+  },
+  {
+    "who": "N",
+    "kind": "close",
+    "text": "In Jesus' name, amen.",
+    "st": 36.1179,
+    "en": 38.7425,
+    "p": [],
+    "w": [
+      [
+        "In",
+        36.1179
+      ],
+      [
+        "Jesus'",
+        36.3503
+      ],
+      [
+        "name,",
+        36.8457
+      ],
+      [
+        "amen.",
+        37.9589
+      ]
+    ]
+  }
+]

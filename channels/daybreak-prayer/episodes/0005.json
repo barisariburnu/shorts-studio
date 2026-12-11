@@ -1,0 +1,49 @@
+{
+  "title": "A Prayer for the People Who Show Up",
+  "description": "A prayer of thanks for the ordinary kindness of a reliable friend, inspired by James 1:17.",
+  "verse": "James 1:17",
+  "series": "Gratitude",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Who would pick you up at five in the morning?"
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Picture that person for a moment."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "James one, verse seventeen, reminds us that every good gift comes from God."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Father, thank you for the friend who set an early alarm for me."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "You saw what that ride cost them in sleep."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me remember to ask how their day went."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Let me show up for them when they need a hand."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Thank you, Lord. Amen."
+    }
+  ]
+}

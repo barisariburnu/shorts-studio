@@ -1,0 +1,59 @@
+{
+  "title": "Your Manager Keeps Changing the Brief",
+  "title_tr": "Yöneticin her seferinde fikrini değiştirirse",
+  "description": "Turn a moving target into a choice your manager can make before you redesign the whole brochure.",
+  "series": "Manager",
+  "visual": "email",
+  "lines": [
+    {
+      "who": "N",
+      "text": "Third draft. Your boss remembers a different plan.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Why is there a photo on every page?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "You wanted photos to tell the story. Should I add more text?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "That's what I meant all along.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Get agreement on one page before you redo twelve.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Let's write down the new version now.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll send two examples this afternoon so we can agree on the direction.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Could one of them have a customer interview?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Sure. I'll use the interview with Sam.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "A sample gives you both something concrete to approve.",
+      "kind": "close"
+    }
+  ]
+}

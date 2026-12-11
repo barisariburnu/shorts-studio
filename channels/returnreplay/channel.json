@@ -1,0 +1,25 @@
+{
+  "name": "ReturnReplay",
+  "format": "returnreplay",
+  "timezone": "Europe/Istanbul",
+  "visibility": "public",
+  "duration": 58,
+  "made_with_ai": false,
+  "routes": {
+    "youtube": "postiz",
+    "facebook": "postiz",
+    "instagram": "postiz"
+  },
+  "windows": [
+    {
+      "start": "11:30",
+      "publish": "12:00"
+    },
+    {
+      "start": "19:30",
+      "publish": "20:00"
+    }
+  ],
+  "daily_max": 2,
+  "minimum_gap_minutes": 240
+}

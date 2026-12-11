@@ -1,0 +1,59 @@
+{
+  "title": "A Place at the Table for Someone New",
+  "description": "A prayer for the courage to welcome someone new. Inspired by Hebrews 13:2.",
+  "verse": "Hebrews 13:2",
+  "series": "Gratitude",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Someone new is standing by the coffee pot"
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "while everyone else finds a seat."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Hebrews thirteen, verse two, reminds us to welcome people"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "we haven't met yet."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Lord, I remember my first morning here."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "One person moved a coat and made room for me."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me do that today."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me the courage to introduce myself"
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "and the kindness to listen and remember a name."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Thank you for that first welcome. Amen."
+    }
+  ]
+}

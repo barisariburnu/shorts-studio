@@ -1,0 +1,49 @@
+{
+  "title": "The Morning After an Argument",
+  "description": "A prayer for repairing the hurt left by an argument, inspired by Ephesians 4:32.",
+  "verse": "Ephesians 4:32",
+  "series": "Family",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "The kitchen is quiet this morning."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Maybe last night's words are still hanging in the air."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Ephesians four, verse thirty-two, calls us to kindness and forgiveness."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Lord, I keep rehearsing what I should have said."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me notice where my words hurt the person I love."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me the courage to apologize without defending myself."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "When they're ready to talk, help me listen all the way through."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Teach me your kindness, Jesus. Amen."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "synchronized": true,
+  "daily_max": {"youtube": 3, "facebook": 3},
+  "slots": [
+    {"youtube": "08:30", "facebook": "08:30"},
+    {"youtube": "12:30", "facebook": "12:30"},
+    {"youtube": "19:00", "facebook": "19:00"}
+  ]
+}

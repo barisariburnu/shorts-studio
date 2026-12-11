@@ -1,0 +1,212 @@
+[
+  {
+    "number": 1,
+    "series": "Manager",
+    "title": "Two Deadlines. Your Boss Says Both Are Urgent.",
+    "pushback": "I need both by five.",
+    "reply": "By five, I can finish one and send a draft of the other. Which one needs to be ready for the client?"
+  },
+  {
+    "number": 2,
+    "series": "Client",
+    "title": "The Client Wants One More Free Revision",
+    "pushback": "It's only a tiny change.",
+    "reply": "Changing the image is quick. Updating all six sizes takes an hour. Shall I send you a quote first?"
+  },
+  {
+    "number": 3,
+    "series": "Coworker",
+    "title": "A Coworker Takes Credit for Your Idea",
+    "pushback": "We all worked on it.",
+    "reply": "We did. I designed the test and Jo ran it. I'll walk everyone through the design, then Jo can share the results."
+  },
+  {
+    "number": 4,
+    "series": "Manager",
+    "title": "Your Manager Wants a Weekend Update",
+    "pushback": "It'll only take a minute.",
+    "reply": "I'll send the latest numbers before I leave on Friday. If you need live figures on Sunday, here's the dashboard."
+  },
+  {
+    "number": 5,
+    "series": "Client",
+    "title": "The Client Moves the Launch Up a Week",
+    "pushback": "We already announced the date.",
+    "reply": "We can launch the main page on that date. Which of the other pages can wait until next week?"
+  },
+  {
+    "number": 6,
+    "series": "Coworker",
+    "title": "They Keep Interrupting You in Meetings",
+    "pushback": "We need to move on.",
+    "reply": "Give me ten seconds to explain the risk. If we skip this check, the customer may get the same email twice."
+  },
+  {
+    "number": 7,
+    "series": "Manager",
+    "title": "Your Boss Wants a Date Before You Have the Details",
+    "pushback": "Just give me your best guess.",
+    "reply": "My estimate is three to five days. I'll confirm tomorrow once I've seen the files."
+  },
+  {
+    "number": 8,
+    "series": "Client",
+    "title": "A Client Asks for a Discount After You Agree on Price",
+    "pushback": "Our budget just changed.",
+    "reply": "We can keep the price we agreed on or cut the second session to fit the new budget. Which works better?"
+  },
+  {
+    "number": 9,
+    "series": "Coworker",
+    "title": "Your Teammate Keeps Asking You to Cover",
+    "pushback": "You did it last time.",
+    "reply": "I had room in my schedule last time. Today I can help you find someone to swap with."
+  },
+  {
+    "number": 10,
+    "series": "Manager",
+    "title": "Your Manager Says You Need More Visibility",
+    "pushback": "You should speak up more.",
+    "reply": "Would a two-minute update in Monday's meeting help, or is there a particular decision you want me involved in?"
+  },
+  {
+    "number": 11,
+    "series": "Client",
+    "title": "A Client Wants the Files Before the Agreed Payment",
+    "pushback": "Don't you trust us?",
+    "reply": "I follow the same process for every project. You can review the preview today, and I'll send the files when the payment clears."
+  },
+  {
+    "number": 12,
+    "series": "Coworker",
+    "title": "A Colleague Corrects You With Old Numbers",
+    "pushback": "Those are the figures I have.",
+    "reply": "Let's check the dates. My copy includes Friday's orders. I'll put the link in the chat so we can compare."
+  },
+  {
+    "number": 13,
+    "series": "Manager",
+    "title": "Your Boss Asks Why You Left on Time",
+    "pushback": "Everyone else stayed late.",
+    "reply": "I finished the handover at five. Was there something else you needed me to cover?"
+  },
+  {
+    "number": 14,
+    "series": "Client",
+    "title": "A Client Wants a Call With No Agenda",
+    "pushback": "It'll be easier if we talk.",
+    "reply": "Happy to talk. What decision should we make by the end of the call? I'll bring the right information."
+  },
+  {
+    "number": 15,
+    "series": "Coworker",
+    "title": "Someone Adds You to Every Meeting",
+    "pushback": "We need you there just in case.",
+    "reply": "Can I join for the first ten minutes to answer questions and then leave you to plan the rollout?"
+  },
+  {
+    "number": 16,
+    "series": "Manager",
+    "title": "Your Manager Keeps Changing the Brief",
+    "pushback": "That's what I meant all along.",
+    "reply": "Let's write down the new version now. I'll send two examples this afternoon so we can agree on the direction."
+  },
+  {
+    "number": 17,
+    "series": "Client",
+    "title": "A Client Calls Your Estimate Too Expensive",
+    "pushback": "Another team quoted half that.",
+    "reply": "Does their quote cover testing and support too? I can price those separately so you can compare."
+  },
+  {
+    "number": 18,
+    "series": "Coworker",
+    "title": "Your Coworker Sends a Late Request in the Group Chat",
+    "pushback": "Everyone's waiting on you.",
+    "reply": "I received the file ten minutes ago. I'll post the first check by three and let you know what still needs work."
+  },
+  {
+    "number": 19,
+    "series": "Manager",
+    "title": "Your Manager Asks You to Train Your Replacement",
+    "pushback": "You can fit it in between tasks.",
+    "reply": "I'll need two afternoons for training. Which of my regular tasks should I hand over first?"
+  },
+  {
+    "number": 20,
+    "series": "Client",
+    "title": "A Client Rejects the Work Without Saying Why",
+    "pushback": "It just doesn't feel right.",
+    "reply": "Let's start with the first screen. Is it the message, the layout, or something else that's bothering you?"
+  },
+  {
+    "number": 21,
+    "series": "Coworker",
+    "title": "A Teammate Keeps Sending Voice Notes",
+    "pushback": "Typing takes too long.",
+    "reply": "Could you put just the decision and the due date in the chat? That way we can both find them later."
+  },
+  {
+    "number": 22,
+    "series": "Manager",
+    "title": "Your Boss Asks You to Lead Without Authority",
+    "pushback": "Just get everyone on board.",
+    "reply": "I can lead the discussion. If the teams disagree on the deadline, who makes the final call?"
+  },
+  {
+    "number": 23,
+    "series": "Client",
+    "title": "A Client Wants a Guarantee You Can't Give",
+    "pushback": "I need you to promise it will work.",
+    "reply": "I can commit to testing both versions and sharing the results on Friday. What would count as a good result for you?"
+  },
+  {
+    "number": 24,
+    "series": "Coworker",
+    "title": "They Want You to Fix the Same Issue Again",
+    "pushback": "It's faster if you do it.",
+    "reply": "Let's do it together this time. You share your screen, and I'll talk you through the step that keeps going wrong."
+  },
+  {
+    "number": 25,
+    "series": "Manager",
+    "title": "Your Manager Wants an Answer in a Crowded Meeting",
+    "pushback": "We need a decision right now.",
+    "reply": "We can agree on the trial today. I'd like to check the cost before we commit to the whole year."
+  },
+  {
+    "number": 26,
+    "series": "Client",
+    "title": "The Client Keeps Adding New Reviewers",
+    "pushback": "Everyone needs a say.",
+    "reply": "Could one person collect the comments by Thursday and flag which changes have final approval?"
+  },
+  {
+    "number": 27,
+    "series": "Coworker",
+    "title": "A Coworker Asks What You Earn",
+    "pushback": "I told you my salary.",
+    "reply": "Thanks for being open with me. I'd rather keep my number private, but I can share the pay range for the role."
+  },
+  {
+    "number": 28,
+    "series": "Manager",
+    "title": "Your Manager Says the Feedback Was Obvious",
+    "pushback": "You should already know this.",
+    "reply": "Could we look at one example from my last report? I want to see what you'd change before I write the next one."
+  },
+  {
+    "number": 29,
+    "series": "Client",
+    "title": "A Client Wants Support at Any Hour",
+    "pushback": "What if something breaks overnight?",
+    "reply": "Our current plan covers business hours. If you need overnight support, let's agree on response times and costs first."
+  },
+  {
+    "number": 30,
+    "series": "Coworker",
+    "title": "Two Teammates Expect You to Pick a Side",
+    "pushback": "You were there. Who was right?",
+    "reply": "I heard two different deadlines. Let's check what we agreed in writing and decide what we can deliver now."
+  }
+]

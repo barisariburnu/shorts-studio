@@ -1,0 +1,54 @@
+{
+  "title": "A Prayer When the News Feels Too Heavy",
+  "description": "A prayer for compassion when the headlines feel overwhelming. Inspired by Psalm 46:1.",
+  "verse": "Psalm 46:1",
+  "series": "Quiet Courage",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Does the morning news follow you into the kitchen"
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "even after you've turned it off?"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Psalm forty-six, verse one, describes God as a shelter"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "and a source of strength when trouble comes."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Lord, I keep thinking about those families."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Be near them and the people helping them."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "My friend has family there and hasn't heard from them."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me the words to ask how they're doing today."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Keep my heart tender, Jesus. Amen."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "When the Rent Is Due Next Week",
+  "description": "A prayer for taking one step today when next week's rent is on your mind. Inspired by Matthew 6:34.",
+  "verse": "Matthew 6:34",
+  "series": "Daily Needs",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "The rent is due next Friday."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "You've done the math three times before breakfast."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "In Matthew six, verse thirty-four, Jesus invites us to face today's troubles first."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Lord, I'm afraid of losing this place."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "I love hearing the kids play in the hallway after school."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me make one call about the help available in our town."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me enough strength for this morning."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Tomorrow is in your hands, Father. Amen."
+    }
+  ]
+}

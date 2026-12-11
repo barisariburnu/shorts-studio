@@ -1,0 +1,59 @@
+{
+  "title": "A Teammate Keeps Sending Voice Notes",
+  "title_tr": "Karar yine bir sesli mesajda kayboldu",
+  "description": "Keep the voice notes and make the final decision easy to find in a busy team chat.",
+  "series": "Coworker",
+  "visual": "phone",
+  "lines": [
+    {
+      "who": "N",
+      "text": "Six voice notes. Which one has the deadline?",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Did you book the room I mentioned yesterday?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I heard two dates. Could you write down the details?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Typing takes too long.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Ask for one line they can send in seconds.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Could you put just the decision and the due date in the chat?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "That way we can both find them later.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "We need the big room on Friday. Book it by noon today.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Got it. I'll pin that message.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Keep the voice notes. Put the decision somewhere searchable.",
+      "kind": "close"
+    }
+  ]
+}

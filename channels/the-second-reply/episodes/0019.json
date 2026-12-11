@@ -1,0 +1,59 @@
+{
+  "title": "Your Manager Asks You to Train Your Replacement",
+  "title_tr": "Yerine gelecek kişiyi eğitmen istenirse",
+  "description": "Show what a proper handover takes and ask which tasks can move to someone else.",
+  "series": "Manager",
+  "visual": "calendar",
+  "lines": [
+    {
+      "who": "N",
+      "text": "You're leaving Friday. Who's training your replacement?",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Can you show Maya how to run payroll this week?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'm still handling the month-end reports.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "You can fit it in between tasks.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Put the training time on the calendar.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "I'll need two afternoons for training.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Which of my regular tasks should I hand over first?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "I'll take the reports. Can Maya practice on Thursday?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Yes. She can practice with last month's numbers while I watch.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Good training needs time for the other person to practice.",
+      "kind": "close"
+    }
+  ]
+}

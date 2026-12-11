@@ -1,0 +1,64 @@
+{
+  "title": "Your Boss Asks You to Lead Without Authority",
+  "title_tr": "Ekip sana emanet ama karar yetkisi kimde?",
+  "description": "Ask who will settle a disagreement before you agree to lead a meeting between two teams.",
+  "series": "Manager",
+  "visual": "meeting",
+  "lines": [
+    {
+      "who": "N",
+      "text": "You're leading the meeting. Who gets the final say?",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Get both teams to agree on a launch date.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Sales wants Monday. Engineering needs another week.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Just get everyone on board.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Find out what happens if nobody budges.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "I can lead the discussion.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "If the teams disagree on the deadline, who makes the final call?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "I will. Send me both options and the risks.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Could you join us for the last five minutes?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Yes. Add me to the invite.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Agree on who decides before the meeting starts.",
+      "kind": "close"
+    }
+  ]
+}

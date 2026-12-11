@@ -1,0 +1,465 @@
+name: shorts-studio
+
+services:
+  studio:
+    container_name: shorts-studio
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: worker
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 2h
+    user: "1000:1000"
+    read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,size=512m,mode=1777
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    environment:
+      STUDIO_SERVER: "1"
+      STUDIO_LIVE: "${STUDIO_LIVE:-false}"
+      STUDIO_CHANNELS: "${STUDIO_CHANNELS:-matchday-arcade,returnreplay,ayetlerden-hikayeler,the-second-reply,daybreak-prayer}"
+      POSTIZ_BASE_URL: "${POSTIZ_BASE_URL:?}"
+      STUDIO_INTERNAL_POSTIZ: "1"
+      STUDIO_POSTIZ_GC: "${STUDIO_POSTIZ_GC:-false}"
+      POSTIZ_API_KEY: "${POSTIZ_API_KEY:-}"
+      ELEVENLABS_API_KEY: "${ELEVENLABS_API_KEY:-}"
+      ELEVENLABS_MONTHLY_CHARS: "${ELEVENLABS_MONTHLY_CHARS:-32000}"
+      REPLY_YOUTUBE_ID: "${REPLY_YOUTUBE_ID:-}"
+      REPLY_FACEBOOK_ID: "${REPLY_FACEBOOK_ID:-}"
+      PRAYER_YOUTUBE_ID: "${PRAYER_YOUTUBE_ID:-}"
+      PRAYER_FACEBOOK_ID: "${PRAYER_FACEBOOK_ID:-}"
+      STUDIO_RENDER_ROOT: /render
+      AYET_YOUTUBE_ID: "${AYET_YOUTUBE_ID:-}"
+      AYET_INSTAGRAM_ID: "${AYET_INSTAGRAM_ID:-}"
+      AYET_FACEBOOK_ID: "${AYET_FACEBOOK_ID:-}"
+      MATCH_YOUTUBE_ID: "${MATCH_YOUTUBE_ID:-}"
+      MATCH_FACEBOOK_ID: "${MATCH_FACEBOOK_ID:-}"
+      MATCH_INSTAGRAM_ID: "${MATCH_INSTAGRAM_ID:-}"
+      REPLAY_YOUTUBE_ID: "${REPLAY_YOUTUBE_ID:-}"
+      REPLAY_FACEBOOK_ID: "${REPLAY_FACEBOOK_ID:-}"
+      REPLAY_INSTAGRAM_ID: "${REPLAY_INSTAGRAM_ID:-}"
+    volumes:
+      - match-jobs:/render/matchday-arcade
+      - replay-jobs:/render/returnreplay
+      - studio-data:/app/var
+      - studio-login:/home/node/.codex
+      - studio-receipts:/receipts
+    depends_on:
+      postiz:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-m", "engine.worker", "--health"]
+      interval: 45s
+      timeout: 10s
+      start_period: 90s
+      retries: 4
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  matchday-render:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: data-renderer
+    command: ["python", "-m", "engine.spool", "matchday-arcade"]
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 25m
+    user: "1000:1000"
+    read_only: true
+    cpus: "2.0"
+    mem_limit: 2g
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,size=384m,mode=1777
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    environment:
+      STUDIO_RENDER_ROOT: /render
+      STUDIO_LIVE: "${STUDIO_LIVE:-false}"
+    volumes:
+      - match-jobs:/render/matchday-arcade
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+    network_mode: none
+
+  replay-render:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: data-renderer
+    command: ["python", "-m", "engine.spool", "returnreplay"]
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 25m
+    user: "1000:1000"
+    read_only: true
+    cpus: "2.0"
+    mem_limit: 2g
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,size=384m,mode=1777
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    environment:
+      STUDIO_RENDER_ROOT: /render
+      STUDIO_LIVE: "${STUDIO_LIVE:-false}"
+    volumes:
+      - replay-jobs:/render/returnreplay
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+
+  postiz-cleaner:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: cleaner
+    restart: unless-stopped
+    init: true
+    network_mode: none
+    user: "0:0"
+    read_only: true
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    cap_add: [DAC_OVERRIDE]
+    environment:
+      STUDIO_POSTIZ_GC: "${STUDIO_POSTIZ_GC:-false}"
+      POSTIZ_PUBLIC_URL: "${POSTIZ_PUBLIC_URL:?}"
+    volumes:
+      - studio-receipts:/receipts
+      - postiz-uploads:/uploads
+    depends_on:
+      studio:
+        condition: service_started
+      postiz:
+        condition: service_started
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+
+  postiz:
+    command: null
+    container_name: postiz
+    depends_on:
+      postiz-postgres:
+        condition: service_healthy
+        required: true
+      postiz-redis:
+        condition: service_healthy
+        required: true
+      temporal:
+        condition: service_healthy
+        required: true
+    entrypoint: null
+    environment:
+      API_LIMIT: ${POSTIZ_API_LIMIT:-30}
+      BACKEND_INTERNAL_URL: http://localhost:3000
+      BEEHIIVE_API_KEY: ""
+      BEEHIIVE_PUBLICATION_ID: ""
+      DATABASE_URL: postgresql://postiz-user:${POSTIZ_DB_PASSWORD:?}@postiz-postgres:5432/postiz-db-local
+      DISABLE_REGISTRATION: "true"
+      DISCORD_BOT_TOKEN_ID: ""
+      DISCORD_CLIENT_ID: ""
+      DISCORD_CLIENT_SECRET: ""
+      DRIBBBLE_CLIENT_ID: ""
+      DRIBBBLE_CLIENT_SECRET: ""
+      ENCRYPTION_KEY: ${POSTIZ_ENCRYPTION_KEY:?}
+      ENCRYPTION_PROVIDER: local
+      FACEBOOK_APP_ID: ${FACEBOOK_APP_ID:-}
+      FACEBOOK_APP_SECRET: ${FACEBOOK_APP_SECRET:-}
+      FEE_AMOUNT: "0.05"
+      FRONTEND_URL: ${POSTIZ_PUBLIC_URL:?}
+      GITHUB_CLIENT_ID: ""
+      GITHUB_CLIENT_SECRET: ""
+      INSTAGRAM_APP_ID: ""
+      INSTAGRAM_APP_SECRET: ""
+      IS_GENERAL: "true"
+      JWT_SECRET: ${POSTIZ_JWT_SECRET:?}
+      LINKEDIN_CLIENT_ID: ""
+      LINKEDIN_CLIENT_SECRET: ""
+      MAIN_URL: ${POSTIZ_PUBLIC_URL:?}
+      MASTODON_CLIENT_ID: ""
+      MASTODON_CLIENT_SECRET: ""
+      MASTODON_URL: ${POSTIZ_MASTODON_URL:-https://mastodon.social}
+      NEXT_PUBLIC_BACKEND_URL: ${POSTIZ_PUBLIC_URL:?}/api
+      NEXT_PUBLIC_DISCORD_SUPPORT: ""
+      NEXT_PUBLIC_POLOTNO: ""
+      NEXT_PUBLIC_UPLOAD_DIRECTORY: /uploads
+      NX_ADD_PLUGINS: "false"
+      OPENAI_API_KEY: ""
+      PINTEREST_CLIENT_ID: ""
+      PINTEREST_CLIENT_SECRET: ""
+      REDDIT_CLIENT_ID: ""
+      REDDIT_CLIENT_SECRET: ""
+      REDIS_URL: redis://postiz-redis:6379
+      RUN_CRON: "true"
+      SLACK_ID: ""
+      SLACK_SECRET: ""
+      SLACK_SIGNING_SECRET: ""
+      STORAGE_PROVIDER: local
+      STRIPE_PUBLISHABLE_KEY: ""
+      STRIPE_SECRET_KEY: ""
+      STRIPE_SIGNING_KEY: ""
+      STRIPE_SIGNING_KEY_CONNECT: ""
+      TEMPORAL_ADDRESS: temporal:7233
+      THREADS_APP_ID: ""
+      THREADS_APP_SECRET: ""
+      TIKTOK_CLIENT_ID: ""
+      TIKTOK_CLIENT_SECRET: ""
+      UPLOAD_DIRECTORY: /uploads
+      X_API_KEY: ""
+      X_API_SECRET: ""
+      YOUTUBE_CLIENT_ID: ${YOUTUBE_CLIENT_ID:-}
+      YOUTUBE_CLIENT_SECRET: ${YOUTUBE_CLIENT_SECRET:-}
+    healthcheck:
+      interval: 30s
+      retries: 5
+      start_period: 2m0s
+      test:
+        - CMD
+        - node
+        - -e
+        - const r=require('http').get('http://localhost:5000/',res=>process.exit(res.statusCode<500?0:1));r.on('error',()=>process.exit(1));r.setTimeout(4000,()=>{r.destroy();process.exit(1)})
+      timeout: 10s
+    image: ghcr.io/gitroomhq/postiz-app:v2.26.2
+    logging:
+      driver: json-file
+      options:
+        max-file: "3"
+        max-size: 10m
+    networks:
+      postiz-network: null
+      temporal-network: null
+    ports:
+      - host_ip: 127.0.0.1
+        mode: ingress
+        protocol: tcp
+        published: "4007"
+        target: 5000
+    restart: always
+    volumes:
+      - source: postiz-config
+        target: /config
+        type: volume
+        volume: {}
+      - source: postiz-uploads
+        target: /uploads
+        type: volume
+        volume: {}
+      - bind:
+          create_host_path: true
+        read_only: true
+        source: ./deploy/postiz-local/postiz-nginx.conf
+        target: /etc/nginx/nginx.conf
+        type: bind
+      - bind:
+          create_host_path: true
+        read_only: true
+        source: ./deploy/postiz-local/meta-privacy.html
+        target: /etc/postiz-meta-privacy.html
+        type: bind
+  postiz-postgres:
+    command: null
+    container_name: postiz-postgres
+    entrypoint: null
+    environment:
+      POSTGRES_DB: postiz-db-local
+      POSTGRES_PASSWORD: ${POSTIZ_DB_PASSWORD:?}
+      POSTGRES_USER: postiz-user
+    healthcheck:
+      interval: 10s
+      retries: 5
+      start_period: 10s
+      test:
+        - CMD-SHELL
+        - pg_isready -U postiz-user -d postiz-db-local
+      timeout: 5s
+    image: postgres:17-alpine
+    networks:
+      postiz-network: null
+    restart: always
+    volumes:
+      - source: postgres-volume
+        target: /var/lib/postgresql/data
+        type: volume
+        volume: {}
+  postiz-redis:
+    command: null
+    container_name: postiz-redis
+    entrypoint: null
+    healthcheck:
+      interval: 10s
+      retries: 5
+      start_period: 5s
+      test:
+        - CMD-SHELL
+        - redis-cli ping | grep -q PONG
+      timeout: 5s
+    image: redis:7.2
+    networks:
+      postiz-network: null
+    restart: always
+    volumes:
+      - source: postiz-redis-data
+        target: /data
+        type: volume
+        volume: {}
+  temporal:
+    command: null
+    container_name: temporal
+    depends_on:
+      temporal-elasticsearch:
+        condition: service_healthy
+        required: true
+      temporal-postgresql:
+        condition: service_healthy
+        required: true
+    entrypoint: null
+    environment:
+      DB: postgres12
+      DB_PORT: "5432"
+      DYNAMIC_CONFIG_FILE_PATH: config/dynamicconfig/development-sql.yaml
+      ENABLE_ES: "true"
+      ES_SEEDS: temporal-elasticsearch
+      ES_VERSION: v7
+      POSTGRES_PWD: ${POSTIZ_TEMPORAL_DB_PASSWORD:?}
+      POSTGRES_SEEDS: temporal-postgresql
+      POSTGRES_USER: temporal
+      TEMPORAL_NAMESPACE: default
+    healthcheck:
+      interval: 10s
+      retries: 10
+      start_period: 30s
+      test:
+        - CMD
+        - temporal
+        - operator
+        - cluster
+        - health
+        - --address
+        - temporal:7233
+      timeout: 5s
+    image: temporalio/auto-setup:1.28.1
+    labels:
+      kompose.volume.type: configMap
+    networks:
+      temporal-network: null
+    restart: always
+    volumes:
+      - bind:
+          create_host_path: true
+        source: ./deploy/postiz-local/dynamicconfig
+        target: /etc/temporal/config/dynamicconfig
+        type: bind
+  temporal-elasticsearch:
+    command: null
+    container_name: temporal-elasticsearch
+    entrypoint: null
+    environment:
+      ES_JAVA_OPTS: -Xms256m -Xmx256m
+      cluster.routing.allocation.disk.threshold_enabled: "true"
+      cluster.routing.allocation.disk.watermark.flood_stage: 128mb
+      cluster.routing.allocation.disk.watermark.high: 256mb
+      cluster.routing.allocation.disk.watermark.low: 512mb
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+    expose:
+      - "9200"
+    healthcheck:
+      interval: 10s
+      retries: 10
+      start_period: 1m0s
+      test:
+        - CMD-SHELL
+        - curl -fsS "http://localhost:9200/_cluster/health?wait_for_status=yellow&timeout=5s"
+          || exit 1
+      timeout: 10s
+    image: elasticsearch:7.17.27
+    networks:
+      temporal-network: null
+    restart: always
+    volumes:
+      - source: temporal-elasticsearch-data
+        target: /usr/share/elasticsearch/data
+        type: volume
+        volume: {}
+  temporal-postgresql:
+    command: null
+    container_name: temporal-postgresql
+    entrypoint: null
+    environment:
+      POSTGRES_PASSWORD: ${POSTIZ_TEMPORAL_DB_PASSWORD:?}
+      POSTGRES_USER: temporal
+    expose:
+      - "5432"
+    healthcheck:
+      interval: 10s
+      retries: 5
+      start_period: 10s
+      test:
+        - CMD-SHELL
+        - pg_isready -U temporal
+      timeout: 5s
+    image: postgres:16
+    networks:
+      temporal-network: null
+    restart: always
+    volumes:
+      - source: temporal-postgres-data
+        target: /var/lib/postgresql/data
+        type: volume
+        volume: {}
+
+networks:
+  postiz-network:
+    name: "${POSTIZ_DATA_NETWORK:-${COMPOSE_PROJECT_NAME}_postiz-network}"
+    external: "${POSTIZ_EXTERNAL_NETWORKS:-false}"
+  temporal-network:
+    name: "${POSTIZ_TEMPORAL_NETWORK:-${COMPOSE_PROJECT_NAME}-temporal-network}"
+    external: "${POSTIZ_EXTERNAL_NETWORKS:-false}"
+
+volumes:
+  studio-data:
+    name: "${STUDIO_VOLUME_PROJECT:-${COMPOSE_PROJECT_NAME}}_studio-data"
+    external: "${STUDIO_EXTERNAL_VOLUMES:-false}"
+  studio-login:
+    name: "${STUDIO_VOLUME_PROJECT:-${COMPOSE_PROJECT_NAME}}_studio-login"
+    external: "${STUDIO_EXTERNAL_VOLUMES:-false}"
+  match-jobs:
+    name: "${STUDIO_VOLUME_PROJECT:-${COMPOSE_PROJECT_NAME}}_match-jobs"
+    external: "${STUDIO_EXTERNAL_VOLUMES:-false}"
+  replay-jobs:
+    name: "${STUDIO_VOLUME_PROJECT:-${COMPOSE_PROJECT_NAME}}_replay-jobs"
+    external: "${STUDIO_EXTERNAL_VOLUMES:-false}"
+  studio-receipts:
+    name: "${POSTIZ_VOLUME_PROJECT:-${COMPOSE_PROJECT_NAME}}_studio-receipts"
+    external: "${POSTIZ_EXTERNAL_VOLUMES:-false}"
+  postgres-volume:
+    name: "${POSTIZ_VOLUME_PROJECT:-${COMPOSE_PROJECT_NAME}}_postgres-volume"
+    external: "${POSTIZ_EXTERNAL_VOLUMES:-false}"
+  postiz-config:
+    name: "${POSTIZ_VOLUME_PROJECT:-${COMPOSE_PROJECT_NAME}}_postiz-config"
+    external: "${POSTIZ_EXTERNAL_VOLUMES:-false}"
+  postiz-redis-data:
+    name: "${POSTIZ_VOLUME_PROJECT:-${COMPOSE_PROJECT_NAME}}_postiz-redis-data"
+    external: "${POSTIZ_EXTERNAL_VOLUMES:-false}"
+  postiz-uploads:
+    name: "${POSTIZ_VOLUME_PROJECT:-${COMPOSE_PROJECT_NAME}}_postiz-uploads"
+    external: "${POSTIZ_EXTERNAL_VOLUMES:-false}"
+  temporal-elasticsearch-data:
+    name: "${POSTIZ_VOLUME_PROJECT:-${COMPOSE_PROJECT_NAME}}_temporal-elasticsearch-data"
+    external: "${POSTIZ_EXTERNAL_VOLUMES:-false}"
+  temporal-postgres-data:
+    name: "${POSTIZ_VOLUME_PROJECT:-${COMPOSE_PROJECT_NAME}}_temporal-postgres-data"
+    external: "${POSTIZ_EXTERNAL_VOLUMES:-false}"

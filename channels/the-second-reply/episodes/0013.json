@@ -1,0 +1,64 @@
+{
+  "title": "Your Boss Asks Why You Left on Time",
+  "title_tr": "Tam saatinde çıkman sorun olunca",
+  "description": "Your manager asks why you left at five. Check whether a task slipped through the handover and agree on a way to flag it.",
+  "series": "Manager",
+  "visual": "phone",
+  "lines": [
+    {
+      "who": "N",
+      "text": "You left work on time. Now you have to explain.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Where were you yesterday? I looked for you at six.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "My shift ended at five.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Everyone else stayed late.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "You could start explaining your evening plans.",
+      "kind": "pause"
+    },
+    {
+      "who": "N",
+      "text": "First, find out what happened after five.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "I finished the handover at five.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Was there something else you needed me to cover?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "We couldn't find the keys to the stockroom.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I gave them to Lee. I'll add that to the handover notes.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Ask what the team needed before explaining where you went.",
+      "kind": "close"
+    }
+  ]
+}

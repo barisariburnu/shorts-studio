@@ -1,0 +1,54 @@
+{
+  "title": "A Prayer Before the School Run",
+  "description": "A prayer for a gentler start when the family is running late, inspired by Proverbs 15:1.",
+  "verse": "Proverbs 15:1",
+  "series": "Family",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "One shoe is missing."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "You're already late, and your voice is getting louder."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Proverbs fifteen, verse one, reminds us that a gentle answer can quiet anger."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Father, help me lower my voice."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "My little one is trying to get ready, too."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give us the patience to look under the couch together."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Maybe we'll even laugh about this."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "If I've spoken harshly, help me apologize before we leave."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Walk us to school in peace. Amen."
+    }
+  ]
+}

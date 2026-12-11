@@ -1,0 +1,69 @@
+{
+  "title": "Your Teammate Keeps Asking You to Cover",
+  "title_tr": "Yine vardiyasını sana bırakmak istiyor",
+  "description": "A teammate needs cover for the front desk. Help them arrange a swap while keeping your own shift.",
+  "series": "Coworker",
+  "visual": "chat",
+  "lines": [
+    {
+      "who": "N",
+      "text": "You covered one shift. Now it's every Friday.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Any chance you could take the front desk again tonight?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I can't tonight. I'm training the new hires.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "You did it last time.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Tempted to list everything on your calendar?",
+      "kind": "pause"
+    },
+    {
+      "who": "N",
+      "text": "Keep it short. Offer one small favor.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "I had room in my schedule last time.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Today I can help you find someone to swap with.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Anyone looking to swap?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Sam wanted to trade Tuesday for Friday.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Perfect. I'll ask Sam.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "You can help someone find cover without taking the shift.",
+      "kind": "close"
+    }
+  ]
+}

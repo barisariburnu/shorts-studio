@@ -1,0 +1,49 @@
+{
+  "title": "Before a Difficult Conversation at Home",
+  "description": "A prayer for the patience to hear someone out at home, inspired by James 1:19.",
+  "verse": "James 1:19",
+  "series": "Family",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "The kids are still asleep."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "It's time for the conversation you've both been putting off."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "James one, verse nineteen, urges us to listen first and be slow to anger."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Jesus, I'm already planning my answer."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me put my phone away and turn toward the person I love."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "When I feel misunderstood, help me pause."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me the patience to ask if I heard them right."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Guide our words this morning, Lord. Amen."
+    }
+  ]
+}

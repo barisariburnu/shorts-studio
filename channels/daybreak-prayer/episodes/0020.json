@@ -1,0 +1,49 @@
+{
+  "title": "Finding Thanks on a Hard Morning",
+  "description": "A prayer for noticing one small kindness during a difficult week. Inspired by 1 Thessalonians 5:18.",
+  "verse": "1 Thessalonians 5:18",
+  "series": "Gratitude",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "What can you be thankful for when the news is still bad?"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "First Thessalonians five, verse eighteen, invites us to give thanks in every circumstance."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "God, I'm still hurting, and I know you hear me."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Thank you for the friend who brought soup last night."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "She washed the dishes and let me cry."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me tell her what that meant to me."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me eyes to notice kindness today."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "In Jesus' name, amen."
+    }
+  ]
+}

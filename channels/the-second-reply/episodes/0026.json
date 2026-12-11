@@ -1,0 +1,59 @@
+{
+  "title": "The Client Keeps Adding New Reviewers",
+  "title_tr": "Müşteri her turda yeni birinden görüş istiyor",
+  "description": "Two people want opposite changes to the same headline. Get one approved list before you edit the page again.",
+  "series": "Client",
+  "visual": "email",
+  "lines": [
+    {
+      "who": "N",
+      "text": "One headline. Three people want it longer. Two want it gone.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "I'm adding our sales team to the review.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "We've already got conflicting edits on the headline.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Everyone needs a say.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Ask who gets the final word.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Could one person collect the comments by Thursday?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Could they flag which changes have final approval?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "I'll do it. Leave the headline alone until then.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll work on the photos in the meantime.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "One approved list saves you from rewriting the same line twice.",
+      "kind": "close"
+    }
+  ]
+}

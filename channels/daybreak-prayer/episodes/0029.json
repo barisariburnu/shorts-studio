@@ -1,0 +1,54 @@
+{
+  "title": "A Prayer for the Family Next Door",
+  "description": "A prayer for the neighbors bringing home a new baby, inspired by Mark 12:31.",
+  "verse": "Mark 12:31",
+  "series": "Daily Needs",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "The family next door just brought their baby home."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "You saw the kitchen light on before dawn."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Mark twelve, verse thirty-one, teaches us to give our neighbors"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "the same care we'd want for ourselves."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Father, give those tired parents a moment of peace."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me ask if they'd welcome dinner tonight."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Let me leave it at the door"
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "so they can rest without having to welcome visitors."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Bless that little family, Lord. Amen."
+    }
+  ]
+}

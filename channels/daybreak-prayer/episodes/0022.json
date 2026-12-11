@@ -1,0 +1,49 @@
+{
+  "title": "The Neighbor You Keep Meaning to Visit",
+  "description": "A prayer about noticing a neighbor who could use a little company. Inspired by Luke 10:33-34.",
+  "verse": "Luke 10:33-34",
+  "series": "New Beginnings",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Have you walked past that porch all week, meaning to stop?"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "In Luke ten, verses thirty-three and thirty-four,"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "a Samaritan stops to care for an injured traveler."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Jesus, I've been waiting for a free afternoon."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "I have ten minutes before I leave for work."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me knock, ask how things are going, and listen."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "If there's an errand I can run, help me offer."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Teach me to be a neighbor today. Amen."
+    }
+  ]
+}

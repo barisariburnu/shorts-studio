@@ -1,0 +1,64 @@
+{
+  "title": "A Client Rejects the Work Without Saying Why",
+  "title_tr": "Müşteri beğenmedi ama sebebini söylemiyor",
+  "description": "Turn vague feedback on a website into one change you can test with the client.",
+  "series": "Client",
+  "visual": "meeting",
+  "lines": [
+    {
+      "who": "N",
+      "text": "The client wants a redesign. You still don't know why.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Can we start over with the homepage?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "What would you like to change?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "It just doesn't feel right.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Pick one spot and offer a few possible reasons.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Let's start with the first screen.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Is it the message, the layout, or something else that's bothering you?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "The headline. It sounds like we're closing the store.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "How about “We're moving next door” instead?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "That's it. Keep the design.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "One specific question saved you a whole redesign.",
+      "kind": "close"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "A Coworker Takes Credit for Your Idea",
+  "title_tr": "Fikrini başkası sahiplendiğinde",
+  "description": "Name your contribution in a meeting while giving teammates credit for theirs.",
+  "series": "Coworker",
+  "visual": "meeting",
+  "lines": [
+    {
+      "who": "N",
+      "text": "A teammate just took credit for your idea. Your turn.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "I came up with a test that cut our waiting time in half.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Could I add how we designed it?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "We all worked on it.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Instead of debating ownership, name the contributions.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "We did. I designed the test and Jo ran it.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll walk everyone through the design. Then Jo can share the results.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Sure. Why did you choose those two groups?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "They had the same number of orders last month.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Give others credit and be specific about your own work.",
+      "kind": "close"
+    }
+  ]
+}

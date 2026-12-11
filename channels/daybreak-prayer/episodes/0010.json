@@ -1,0 +1,49 @@
+{
+  "title": "A Prayer for Your First Day at Work",
+  "description": "A prayer for walking through an unfamiliar door on your first day at work. Inspired by Psalm 119:105.",
+  "verse": "Psalm 119:105",
+  "series": "New Beginnings",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "You're early for your first day."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "You're sitting in the parking lot, practicing your introduction."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Psalm one hundred nineteen, verse one hundred five, pictures God's word as a lamp."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Lord, light the few steps I can see."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me walk through that door and introduce myself."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me the freedom to ask questions when I'm unsure."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me remember the name of the first person who welcomes me."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Walk beside me today. Amen."
+    }
+  ]
+}

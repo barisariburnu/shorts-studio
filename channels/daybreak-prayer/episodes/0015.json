@@ -1,0 +1,54 @@
+{
+  "title": "When Your Sister Is Doing Everything Alone",
+  "description": "A prayer about turning concern for your sister into practical help, inspired by Galatians 6:2.",
+  "verse": "Galatians 6:2",
+  "series": "Family",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Your sister says she's fine."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "You can hear how tired she is."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Galatians six, verse two, asks us to help carry each other's burdens."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Lord, my sister has so much on her shoulders."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me offer something I can actually do."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "I could take the kids to practice on Thursday."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "If that doesn't help, let me listen to what she needs."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me follow through this week."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "May she feel your love through mine. Amen."
+    }
+  ]
+}

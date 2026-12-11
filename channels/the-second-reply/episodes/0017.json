@@ -1,0 +1,59 @@
+{
+  "title": "A Client Calls Your Estimate Too Expensive",
+  "title_tr": "Müşteri fiyatını yüksek bulduğunda",
+  "description": "A cheaper quote can leave out work the client expects. Ask what happens after launch.",
+  "series": "Client",
+  "visual": "phone",
+  "lines": [
+    {
+      "who": "N",
+      "text": "A client says you're too expensive. Do you lower your price?",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "We like the proposal, but it's way too expensive.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Which part were you hoping to spend less on?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Another team quoted half that.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Before you cut your price, check what's included.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Does their quote cover testing and support too?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I can price those separately so you can compare.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Hang on. Their support ends on launch day.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Ours covers the first month. I'll highlight that in the quote.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Check what each price buys before you offer a discount.",
+      "kind": "close"
+    }
+  ]
+}

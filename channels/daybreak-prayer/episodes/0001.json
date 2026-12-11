@@ -1,0 +1,59 @@
+{
+  "title": "A Morning Prayer When the Bills Are Piling Up",
+  "description": "A quiet prayer for the morning you wake up worrying about bills. Inspired by Philippians 4:6.",
+  "verse": "Philippians 4:6",
+  "series": "Daily Needs",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "If you're counting bills before you even get out of bed,"
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "let's pray together."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Philippians four, verse six, invites us to bring our worries to God."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Father, you know what's due and what I have left."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Thank you for carrying me through yesterday."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me courage to open the envelope,"
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "wisdom to make the call,"
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "and the humility to ask for help."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Stay with me as I take one small step today."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "In Jesus' name, amen."
+    }
+  ]
+}

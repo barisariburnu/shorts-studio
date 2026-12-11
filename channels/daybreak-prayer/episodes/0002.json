@@ -1,0 +1,54 @@
+{
+  "title": "A Prayer for the Child Who Stopped Calling",
+  "description": "A prayer for parents who miss hearing their child's voice, inspired by the father's welcome in Luke 15:20.",
+  "verse": "Luke 15:20",
+  "series": "Family",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Sundays used to be the day your child called."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Now you miss those long conversations."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "In Luke fifteen, verse twenty, a father sees his son coming home."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "With compassion, he runs to meet him."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Father, I miss hearing my child's voice."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Please watch over them wherever they are today."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me respect the space they've asked for."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "If they call, let my first words be a welcome."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Keep my heart tender, Lord. Amen."
+    }
+  ]
+}

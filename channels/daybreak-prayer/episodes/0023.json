@@ -1,0 +1,54 @@
+{
+  "title": "A Prayer as Your Child Leaves for College",
+  "description": "A prayer for the drive home after college drop-off, inspired by Psalm 121:8.",
+  "verse": "Psalm 121:8",
+  "series": "Family",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Did you find your child's favorite sweatshirt in the car"
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "after you said goodbye at college?"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Psalm one hundred twenty-one, verse eight,"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "reminds us that God watches over us wherever we go."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Father, watch over my child in that unfamiliar room."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Be near me on the quiet drive home."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me the patience to let them settle in."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "I'll mail the sweatshirt with a note."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Hold us both in your care. Amen."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Your Boss Wants a Date Before You Have the Details",
+  "title_tr": "Ayrıntılar olmadan tarih istenirse",
+  "description": "Give a useful estimate without promising a deadline before you have the files.",
+  "series": "Manager",
+  "visual": "chat",
+  "lines": [
+    {
+      "who": "N",
+      "text": "No files yet. Your manager wants a deadline.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "How soon can we finish the customer report?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I need to check the files before I promise a date.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Just give me your best guess.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Separate your estimate from your commitment.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "My estimate is three to five days.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll confirm tomorrow once I've seen the files.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "What should I tell the customer today?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Tell them they'll have a confirmed date by noon tomorrow.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Give a range, then name the moment you'll know more.",
+      "kind": "close"
+    }
+  ]
+}

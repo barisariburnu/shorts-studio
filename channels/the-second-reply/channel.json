@@ -1,0 +1,23 @@
+{
+  "name": "The Second Reply",
+  "brief": "Original fictional everyday conversations at work for native and non-native English speakers. When a first answer meets pushback, show a second response that gives the other person a useful choice. One concrete constraint, realistic pushback and a believable resolution. Avoid legal and HR judgments. Do not default to a managerial voice for every conflict.",
+  "series": [
+    "Manager",
+    "Client",
+    "Coworker"
+  ],
+  "timezone": "America/New_York",
+  "time": "12:30",
+  "queue_depth": 4,
+  "visibility": "public",
+  "made_with_ai": true,
+  "voices": {
+    "N": "nPczCjzI2devNBz1zQrb",
+    "M": "CwhRBWXzGAHq8TQ4Fs17",
+    "Y": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "model": "eleven_v4",
+  "speed": 1,
+  "facebook_time": "12:30",
+  "format": "dialogue"
+}

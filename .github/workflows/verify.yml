@@ -1,0 +1,36 @@
+name: Studio offline checks
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      POSTIZ_PUBLIC_URL: https://postiz.example.invalid
+      POSTIZ_BASE_URL: https://postiz.example.invalid/api/public/v1
+      POSTIZ_JWT_SECRET: ci-placeholder
+      POSTIZ_DB_PASSWORD: ci-placeholder
+      POSTIZ_TEMPORAL_DB_PASSWORD: ci-placeholder
+      POSTIZ_ENCRYPTION_KEY: ci-placeholder
+      STUDIO_LIVE: "false"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate Compose
+        run: python3 tools/compose_full.py --check
+      - name: Build and run offline checks
+        run: |
+          docker compose build studio matchday-render replay-render
+          docker compose build postiz-cleaner
+          docker compose run --rm --no-deps studio python -m engine.worker --once
+          docker compose run --rm --no-deps matchday-render python -m engine.spool matchday-arcade --once
+          docker compose run --rm --no-deps replay-render python -m engine.spool returnreplay --once
+          docker compose run --rm --no-deps studio python studio.py preview daybreak-prayer --frames --quick
+          docker compose run --rm --no-deps postiz-cleaner python3 -m engine.postiz_gc --once

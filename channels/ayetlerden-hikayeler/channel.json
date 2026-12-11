@@ -1,0 +1,32 @@
+{
+  "name": "Ayetlerden Hikayeler",
+  "format": "ayet",
+  "timezone": "Europe/Istanbul",
+  "visibility": "public",
+  "duration": 90,
+  "made_with_ai": true,
+  "routes": {
+    "youtube": "postiz",
+    "facebook": "postiz",
+    "instagram": "postiz"
+  },
+  "windows": [
+    {
+      "start": "10:00",
+      "publish": "12:00"
+    },
+    {
+      "start": "14:00",
+      "publish": "16:00"
+    },
+    {
+      "start": "18:00",
+      "publish": "20:00"
+    }
+  ],
+  "daily_max": 3,
+  "minimum_gap_minutes": 240,
+  "visual_style": "cinematic-3d",
+  "editorial_version": 8,
+  "editorial_approved_version": null
+}

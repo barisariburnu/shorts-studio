@@ -1,0 +1,64 @@
+{
+  "title": "A Client Wants a Call With No Agenda",
+  "title_tr": "Müşteri konuyu söylemeden görüşmek istiyor",
+  "description": "A vague request for a call turns into a choice between two designs. Find out what your client needs to decide.",
+  "series": "Client",
+  "visual": "chat",
+  "lines": [
+    {
+      "who": "N",
+      "text": "“Quick call?” Twelve tabs open. Which ones will you need?",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Have you got five minutes to talk about the website?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Sure. Can you send me the details first?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "It'll be easier if we talk.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Ask for one decision they want to make.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Happy to talk.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "What decision should we make by the end of the call?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll bring the right information.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "We need to pick a homepage before tomorrow's demo.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll pull up both designs. Give me a minute.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Now you know which two tabs to keep open.",
+      "kind": "close"
+    }
+  ]
+}

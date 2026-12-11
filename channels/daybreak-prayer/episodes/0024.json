@@ -1,0 +1,54 @@
+{
+  "title": "When Your Plans Change Overnight",
+  "description": "A prayer for the morning your carefully made plans fall through. Inspired by Proverbs 16:9.",
+  "verse": "Proverbs 16:9",
+  "series": "Daily Needs",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "What if the first email you open changes your whole week?"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Proverbs sixteen, verse nine, reminds us that we make our plans,"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "and the Lord guides our steps."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "God, I worked hard to get everything in place."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "I'm disappointed, and I need a moment."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me see what needs my attention and what can wait."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me courage to call the person counting on me"
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "and explain what's changed."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Guide my next step, Lord. Amen."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Shorts Studio
+
+Kullanıcıya Türkçe yanıt ver. Kod açıklamaları ve docstring'ler İngilizce olsun. Önce README.md, BASLA.md ve ilgili kanalın docs altındaki belgesini oku.
+
+- Bu bağımsız bir Git deposudur. Arayüz, ana bilgisayar zamanlayıcısı veya eski projeye çalışma bağımlılığı ekleme. İlk geçiş malzemesini yalnız temp altında tut. Eski depoya yazma.
+- Coolify üzerinde aynı Dockerfile kullanılır. Yayın sahibi yalnız studio servisidir. İki çizim servisine API anahtarı, Docker soketi, Codex oturumu veya yayın defteri verilmez. Yeni kanalı sessizce etkinleştirme.
+- Harici hesaplara dokunan bir denemeyi çevrimdışı test gibi çalıştırma. Canlı işlemler ilk kurulumda kapalıdır. Kullanıcı açıkça istemedikçe yayın açma, hesap değişikliği yapma, bütçeyi artırma, gönderiyi iptal etme veya GitHub'a gönderme.
+- Kod üretiminden ayrı olan senaryo görevlerinde gpt-6.2-sol ve high kullanılır. Kullanılamazsa üretimi beklet. Başka modele otomatik geçme. Sırları, ortam dökümlerini, hizmet yanıtlarını ve kullanıcı oturumunu loglama.
+- Her kanalın dili, hedefleri ve üretim kuralları kendi profilinden gelir. Türkçe kanal için Kur’an ve kişisel yorum ayrımını koru. Peygamber tasviri üretme. İngilizce kanallara Türkçe altyazı ekleme. Gerçek maç görüntüleri veya kaynağı doğrulanmamış fiyatlar kullanma.
+- Arayüz, çıktı videosu arşivi ve ikinci zamanlayıcı oluşturma. Planlamayı yayın sayma. Belirsiz gönderiyi kontrol etmeden yineleme. Yayımlanan medyayı tüm hedefler doğrulandıktan sonra temizle. Geçmiş kimliklerini, bütçe defterlerini, kaynak dosyalarını ve aktif işler için gereken materyalleri koru.
+- MatchdayArcade için docs/MATCHDAY.md belgesindeki eski fikstür filtresini ve 11.00 TSİ’den itibaren 15 dakikalık takvimi kullan. Üç maç sınırı uygulama. The Second Reply, Daybreak Prayer ve Ayetlerden Hikayeler için kanal günü başına üç, ReturnReplay için iki plan yuvası aç. Maçlar dışındaki yayınları en az dört saat ayır. Pazartesi 04.15 TSİ analizi yalnızca sonraki işleri etkiler ve maç saatlerini değiştirmez. Her bölümün tüm hesaplarında aynı MP4 ve ortak yayın saati kullan. Ayetlerden Hikayeler için sinematik 3B üretimi ve 90 saniye sınırını koru. Süre kaçtıysa toplu telafi yapma. Yayın kalitesini korumak için kontrolü geçen özgün metin yoksa bekle.
+- MatchdayArcade'de tüm kulüp maçlarında en az bir takım doğrulanmış UEFA ilk 50 listesinde, uygun A millî takım maçlarında en az bir ülke doğrulanmış FIFA erkekler ilk 20 listesinde olmalı. Ayetlerden Hikayeler'in örnek senaryosu kullanıcı onayı alınana kadar yalnız metin olarak hazırlanır. Bu süre içinde Ayet seslendirmesi ve yeni video üretimi bekler.
+- Compose kaynağını veya Postiz şablonunu değiştirince python tools/compose_full.py çalıştır. python -m unittest discover -q ve node --test renderer/test.cjs renderer/test-faith.cjs renderer/test-ayet.cjs ile doğrula. Hesap içermeyen tam üretim denemesi python tools/smoke.py ile yapılır.
+

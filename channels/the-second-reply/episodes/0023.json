@@ -1,0 +1,59 @@
+{
+  "title": "A Client Wants a Guarantee You Can't Give",
+  "title_tr": "Müşteri sonuç garantisi istediğinde",
+  "description": "Turn a request for guaranteed sales into a test with a deadline and a specific measure of success.",
+  "series": "Client",
+  "visual": "email",
+  "lines": [
+    {
+      "who": "N",
+      "text": "Double sales by Friday. Can you promise that?",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Will this new checkout page double our sales?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "We won't know until customers try it.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "I need you to promise it will work.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Make a promise you can keep.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "I can commit to testing both versions and sharing the results on Friday.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "What would count as a good result for you?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "More people finishing their orders on mobile.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Let's compare completion rates on phones.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Agree on what you'll measure before you make a prediction.",
+      "kind": "close"
+    }
+  ]
+}

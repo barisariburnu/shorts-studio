@@ -1,0 +1,49 @@
+{
+  "title": "A Prayer for the Empty Chair at Breakfast",
+  "description": "A prayer for the first few minutes of breakfast when someone is missing. Inspired by Psalm 34:18.",
+  "verse": "Psalm 34:18",
+  "series": "Quiet Courage",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "You took down two mugs again."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "For a moment, you forgot."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Psalm thirty-four, verse eighteen, tells us God stays close to people who are grieving."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "God, I miss the sound of that chair sliding across the floor."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "I miss having someone to tell about my dreams."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Stay with me here at the table while the coffee cools."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me a chance to tell someone my favorite story about them today."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Hold me close, Lord. Amen."
+    }
+  ]
+}

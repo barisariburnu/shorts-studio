@@ -1,0 +1,69 @@
+{
+  "title": "They Want You to Fix the Same Issue Again",
+  "title_tr": "Arkadaşın aynı sorun için yine sana geldi",
+  "description": "Help a teammate fix a spreadsheet they use every Friday. Let them try the last step while you're still on the call.",
+  "series": "Coworker",
+  "visual": "chat",
+  "lines": [
+    {
+      "who": "N",
+      "text": "Third Friday in a row. Same spreadsheet. Same problem.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "My totals are wrong again. Can you fix them?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Did you try the steps I sent?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "It's faster if you do it.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Let them do the clicking.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Let's do it together this time.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "You share your screen.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll talk you through the step that keeps going wrong.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Which rows does that formula include?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Oh, it stops at Thursday. Let me add Friday.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "There. That matches the receipt.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Next Friday, they'll know exactly where to look.",
+      "kind": "close"
+    }
+  ]
+}

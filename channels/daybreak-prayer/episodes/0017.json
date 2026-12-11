@@ -1,0 +1,49 @@
+{
+  "title": "Before You Reach Out to an Old Friend",
+  "description": "A prayer for making peace while leaving an old friend free to respond. Inspired by Romans 12:18.",
+  "verse": "Romans 12:18",
+  "series": "New Beginnings",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "You've typed a message to an old friend."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Your thumb is hovering over the screen."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Romans twelve, verse eighteen, encourages us to do our part to make peace."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "God, help me own the hurt I caused."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me plain words for an honest apology."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "When I read it back, help me take out the excuses."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give my friend room to answer in their own time."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Whatever comes next, keep my heart open. Amen."
+    }
+  ]
+}

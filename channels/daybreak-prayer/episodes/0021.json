@@ -1,0 +1,54 @@
+{
+  "title": "When You Wake Up at Three in the Morning",
+  "description": "A prayer for the thoughts that come back when the house is still. Inspired by 1 Peter 5:7.",
+  "verse": "1 Peter 5:7",
+  "series": "Quiet Courage",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "It's three in the morning."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Are you rehearsing tomorrow's conversation again?"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "First Peter five, verse seven, reminds us how deeply God cares."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "We can trust him with our worries."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Lord, you know the words I'm afraid to hear."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "I'm bringing you that fear, just as it is."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Let me put my phone down and rest here with you."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "When morning comes, help me listen before I answer."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Stay close tonight, Lord. Amen."
+    }
+  ]
+}

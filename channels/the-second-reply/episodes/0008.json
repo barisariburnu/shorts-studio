@@ -1,0 +1,64 @@
+{
+  "title": "A Client Asks for a Discount After You Agree on Price",
+  "title_tr": "Fiyatta anlaştıktan sonra gelen indirim talebi",
+  "description": "A photography client needs a lower price. Offer a smaller shoot and spell out what stays in the package.",
+  "series": "Client",
+  "visual": "phone",
+  "lines": [
+    {
+      "who": "N",
+      "text": "The price was settled. Now your client wants a discount.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Could you take twenty percent off the photo shoot?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "That price covers two sessions at your restaurant.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Our budget just changed.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Give them a way to spend less.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "We can keep the price we agreed on",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "or cut the second session to fit the new budget.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Which works better?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "One session, then. Can we still get the menu shots?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Yes. We'll skip the staff portraits.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Before you lower the price, agree on what comes out.",
+      "kind": "close"
+    }
+  ]
+}

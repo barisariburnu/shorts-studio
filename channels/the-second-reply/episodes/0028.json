@@ -1,0 +1,64 @@
+{
+  "title": "Your Manager Says the Feedback Was Obvious",
+  "title_tr": "Yöneticin bunu zaten bilmen gerektiğini söylüyor",
+  "description": "Your manager says the point of your report is hard to find. Ask for one example and try a new opening line together.",
+  "series": "Manager",
+  "visual": "meeting",
+  "lines": [
+    {
+      "who": "N",
+      "text": "Your boss calls it obvious. You're still confused.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Your reports need to get to the point faster.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Which part took too long?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "You should already know this.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Put the actual report in front of you both.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Could we look at one example from my last report?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I want to see what you'd change before I write the next one.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Here. The store closure is buried on page three.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "So I'd open with the closure date?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Exactly.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Now you know what belongs in the first sentence.",
+      "kind": "close"
+    }
+  ]
+}

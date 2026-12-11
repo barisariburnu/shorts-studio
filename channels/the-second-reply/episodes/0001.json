@@ -1,0 +1,79 @@
+{
+  "title": "Two Deadlines. Your Boss Says Both Are Urgent.",
+  "title_tr": "İki teslim, bir saat",
+  "description": "When both tasks are urgent, find out which one the client needs in final form.",
+  "series": "Manager",
+  "visual": "deadline",
+  "lines": [
+    {
+      "who": "N",
+      "text": "Two deadlines. One hour. What do you say?",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Can you finish the report and the slides today?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I have time to finish one.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Which should I start with?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "I need both by five.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Before you type, “I'll try,” pause.",
+      "kind": "pause"
+    },
+    {
+      "who": "N",
+      "text": "Give your boss a choice you can actually deliver.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "By five, I can finish one and send a draft of the other.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Which one needs to be ready for the client?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "The slides.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "A draft of the report is fine.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Got it.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Final slides and a draft report by five.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "When both are urgent, ask which one has to be final.",
+      "kind": "close"
+    }
+  ]
+}

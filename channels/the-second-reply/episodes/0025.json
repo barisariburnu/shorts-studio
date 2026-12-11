@@ -1,0 +1,59 @@
+{
+  "title": "Your Manager Wants an Answer in a Crowded Meeting",
+  "title_tr": "Toplantıda hemen karar vermen istenirse",
+  "description": "Twenty people are waiting. Here's how to approve a short trial while you check the annual cost for the whole team.",
+  "series": "Manager",
+  "visual": "meeting",
+  "lines": [
+    {
+      "who": "N",
+      "text": "Twenty people are waiting for you to say yes.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Can we buy the annual plan for the whole team?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I've only seen the price for one person.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "We need a decision right now.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Which part can you safely approve today?",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "We can agree on the trial today.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'd like to check the cost before we commit to the whole year.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "All right. Can we start the trial this afternoon?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Yes. I'll get a team quote by Friday.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Make it clear where your yes ends.",
+      "kind": "close"
+    }
+  ]
+}

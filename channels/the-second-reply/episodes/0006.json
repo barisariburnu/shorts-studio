@@ -1,0 +1,59 @@
+{
+  "title": "They Keep Interrupting You in Meetings",
+  "title_tr": "Toplantıda sözün kesilirse",
+  "description": "Ask for ten seconds to explain one concrete risk in a meeting.",
+  "series": "Coworker",
+  "visual": "meeting",
+  "lines": [
+    {
+      "who": "N",
+      "text": "Interrupted again? Here's how to finish your point.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Okay, let's skip ahead to the next slide.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I haven't finished explaining the last check.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "We need to move on.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Ask for a few seconds and say why they matter.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Give me ten seconds to explain the risk.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "If we skip this check, the customer may get the same email twice.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Can you run the check before lunch?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Yes. I'll post the result in the group chat.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "A brief request works better when people know what's at stake.",
+      "kind": "close"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "A Prayer for Hands Looking for Work",
+  "description": "A prayer for the morning you start searching for work again, inspired by Psalm 90:17.",
+  "verse": "Psalm 90:17",
+  "series": "Daily Needs",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Another morning of checking your inbox."
+    },
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Still no word about the job."
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "In Psalm ninety, verse seventeen, the writer asks God to make our work last."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Lord, these hands are ready to work again, and waiting is hard."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me remember the skills I've built over the years."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Give me courage to call a former coworker today."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Help me tell them what kind of work I'm looking for."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "Guide my hands today. Amen."
+    }
+  ]
+}

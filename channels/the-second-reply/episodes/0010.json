@@ -1,0 +1,64 @@
+{
+  "title": "Your Manager Says You Need More Visibility",
+  "title_tr": "“Daha görünür ol” ne demek?",
+  "description": "Turn vague feedback about visibility into a specific role in the next team decision.",
+  "series": "Manager",
+  "visual": "meeting",
+  "lines": [
+    {
+      "who": "N",
+      "text": "Your review says, “Be more visible.” What does that mean?",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Your work's solid, but people barely hear from you.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Do you mean I should send more updates?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "You should speak up more.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Offer two examples and see which one fits.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Would a two-minute update in Monday's meeting help,",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "or is there a particular decision you want me involved in?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Actually, we pick a supplier on Thursday.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "You've worked with both. Who would you choose?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll bring a recommendation and explain why.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Ask where your experience could change a decision.",
+      "kind": "close"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Two Teammates Expect You to Pick a Side",
+  "title_tr": "İki ekip arkadaşın da tarafını seçmeni bekliyor",
+  "description": "Two colleagues remember different deadlines. Check the written agreement and separate the draft date from the final delivery.",
+  "series": "Coworker",
+  "visual": "chat",
+  "lines": [
+    {
+      "who": "N",
+      "text": "Two teammates are arguing. Now they want your verdict.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Tell Sam we promised the client we'd finish by Friday.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I remember Monday coming up too.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "You were there. Who was right?",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Open the email you sent after the meeting.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "I heard two different deadlines.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Let's check what we agreed in writing.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Then we can decide what to deliver now.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Oh, Friday was the draft. Monday was the final version.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "The draft's ready. I'll send it now.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Sometimes two dates mean two different deliveries.",
+      "kind": "close"
+    }
+  ]
+}

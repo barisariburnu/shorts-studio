@@ -1,0 +1,64 @@
+{
+  "title": "Your Coworker Sends a Late Request in the Group Chat",
+  "title_tr": "Dosya yeni geldi ama herkes seni bekliyor",
+  "description": "When the team chat makes you sound late, give the time you received the file and name the next update.",
+  "series": "Coworker",
+  "visual": "chat",
+  "lines": [
+    {
+      "who": "N",
+      "text": "You just got the file. The team thinks you're late.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Any news on the order list? We need to print it.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'm checking the addresses now.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Everyone's waiting on you.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Say when it arrived and when you'll have news.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "I received the file ten minutes ago.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll post my first update by three.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll flag any addresses that still need work.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Can we print the confirmed orders first?",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Yes. I'll put those on a separate sheet.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Now the team knows when printing can start.",
+      "kind": "close"
+    }
+  ]
+}

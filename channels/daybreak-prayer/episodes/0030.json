@@ -1,0 +1,54 @@
+{
+  "title": "A Thank You Before the House Wakes Up",
+  "description": "A quiet prayer of thanks for ordinary signs of love. Inspired by Psalm 92:1-2.",
+  "verse": "Psalm 92:1-2",
+  "series": "Gratitude",
+  "visual": "sunrise",
+  "lines": [
+    {
+      "who": "N",
+      "kind": "hook",
+      "text": "Before anyone else wakes up, what's one small kindness you remember?"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "Psalm ninety-two, verses one and two, invites us"
+    },
+    {
+      "who": "N",
+      "kind": "verse",
+      "text": "to begin the morning by speaking of God's faithful love."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Lord, thank you for the cup left beside the kettle."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Someone knew I'd be up early."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "Thank you for the hands that put it there."
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "When I hear footsteps in the hall,"
+    },
+    {
+      "who": "N",
+      "kind": "prayer",
+      "text": "help me say my thanks out loud."
+    },
+    {
+      "who": "N",
+      "kind": "close",
+      "text": "In Jesus' name, amen."
+    }
+  ]
+}

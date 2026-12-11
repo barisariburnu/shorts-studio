@@ -1,0 +1,59 @@
+{
+  "title": "A Colleague Corrects You With Old Numbers",
+  "title_tr": "Toplantıda eski rakamlarla seni düzeltirlerse",
+  "description": "When two order totals clash in a meeting, check which orders each report includes before changing the slide.",
+  "series": "Coworker",
+  "visual": "meeting",
+  "lines": [
+    {
+      "who": "N",
+      "text": "You say eighty orders. A colleague cuts in.",
+      "kind": "hook"
+    },
+    {
+      "who": "M",
+      "text": "Hang on. We only had sixty. Your slide's wrong.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "Are you looking at the weekly report?",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Those are the figures I have.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Give both numbers a chance to be right.",
+      "kind": "tip"
+    },
+    {
+      "who": "Y",
+      "text": "Let's check the dates. My copy includes Friday's orders.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll put the link in the chat so we can compare.",
+      "kind": "talk"
+    },
+    {
+      "who": "M",
+      "text": "Oh, mine stops at Thursday. That's the missing twenty.",
+      "kind": "talk"
+    },
+    {
+      "who": "Y",
+      "text": "I'll add the date to the slide.",
+      "kind": "talk"
+    },
+    {
+      "who": "N",
+      "text": "Put the date beside the total so everyone knows what's included.",
+      "kind": "close"
+    }
+  ]
+}
